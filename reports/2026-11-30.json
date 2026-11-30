@@ -1,0 +1,191 @@
+{
+  "type": "seo_log",
+  "date": "2026-11-30",
+  "entries": [
+    {
+      "site": "한글완전정복",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 유아 한글교육 검색 결과 '한글의 해' 훈맹정음(점자) 전시 등 유아 한글교육과 무관, 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "5c4e97c"
+    },
+    {
+      "site": "코딩미",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 코딩/정보교과 및 순천 서브시그널 검색 결과 '2026 정보과학 인재양성 공모전 수상자'(10/30, etnews)는 행정적 수상 발표로 관련성 기준 미달, 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "9863c72"
+    },
+    {
+      "site": "잉글리시이지",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 우선순위 지역(인천 검단·경기 시흥·부산·강릉·서울 광진구·경남 사천) 검색 결과 학원 광고성 콘텐츠만 확인, 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "14d261b"
+    },
+    {
+      "site": "LK 엘케이",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 소상공인/카드결제수수료/자판기 업계 검색 결과 11월 신규 소식 미확인(카드수수료 자료는 2월 기준으로 기간 초과), 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "b048c3d"
+    },
+    {
+      "site": "성공적인 창업",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: POS·키오스크 업계 동향 검색 결과 FindersAI AI결제 확산 기사(11/5)는 유인 계산대 보조 기술로 '무인' 업태와 직접 관련성 낮아 관련성 기준 미달, 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "abfbb66"
+    },
+    {
+      "site": "스터디123",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 검정고시 응시자격·나이제한 변경 및 비인가 국제학교 연계 검색 결과 공식 변경 소식 미확인, 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "c0eae94"
+    },
+    {
+      "site": "1등급만들기(강진과외)",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 강진 지역 교육 뉴스 검색 결과 11월 입찰공고만 확인(교육지원청 보도자료 없음), 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "3296a30"
+    },
+    {
+      "site": "탄탄과외(강릉과외)",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 강릉 동명초등학교 지명 검색 결과 학교 기본정보만 확인(동명초 뮤지컬 기사는 대전 소재로 오인 배제), 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "14d261b"
+    },
+    {
+      "site": "성적오름",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 전국 초중고 교육 뉴스 범위에서 수능 성적통지(12/11)·이의신청 소식은 기존 카드와 중복, 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "110e4eb"
+    },
+    {
+      "site": "국제학교전문과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 채드윅송도·브랭섬홀아시아·광주외국인학교·수원국제학교 검색 결과 입시학원 블로그/오래된 자료만 확인(공식 학교 보도 아님), 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신(src/mocks/news.ts, npm run type-check 통과)",
+      "commit": "e520b8e"
+    },
+    {
+      "site": "홍성과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 홍성 지역 교육 뉴스 검색 결과 11월 신규 기사 미확인(관련 기사는 1~2월 보도로 기간 초과), 최신 뉴스 날짜만 갱신",
+      "commit": "af36190"
+    },
+    {
+      "site": "진주산청과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 진주·산청 지역 교육 뉴스 검색 결과 교육혁신선도지역 선정(11/3)은 어제 이미 다룬 주제와 동일 사안으로 중복, 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "425098a"
+    },
+    {
+      "site": "영암과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 영암 시종초·신북초 지명 검색 결과 통학차량 입찰공고만 확인(관련성 기준 미달), 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "e63ca0a"
+    },
+    {
+      "site": "김해과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 김해 삼계동·장유동 지명 검색 결과 교직원 채용공고만 확인(관련성 기준 미달), 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "f4ab24c"
+    },
+    {
+      "site": "나주과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 나주 혁신도시 지명 검색 결과 매성초 신설·나주공고 특성화고 선정 등은 4월 자료로 기간 초과 또는 어제 다룬 '나주교육 빅뱅'과 중복, 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "5f8d1cf"
+    },
+    {
+      "site": "전주과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 전주 신시가지·송천동·진북초 지명 검색 결과 관련 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "f6cd117"
+    },
+    {
+      "site": "안동과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 안동 옥동 지명 검색 결과 학원 교습비 현황·학원 광고만 확인(관련성 기준 미달), 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "d932679"
+    },
+    {
+      "site": "경주과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 경주 지역 교육 뉴스 검색 결과 지역아동센터 축제·AI특강 모집 등은 기념행사성/일반행정으로 관련성 기준 미달, 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "7781df1"
+    },
+    {
+      "site": "영천과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 영천 신녕면·화산초 지명 검색 결과 화산초는 신녕면이 아닌 화산면 소재로 확인, 화산중 폐교 활용 소식은 재학생 교육과 무관, 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "24b2784"
+    },
+    {
+      "site": "영주과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 영주제일고·영광고 지명 검색 결과 11월 신규 기사 미확인(영광고 진학우수교 선정은 8월, 영주제일고 국제교류는 어제 이미 다룬 주제와 중복), 최신 뉴스 날짜만 갱신",
+      "commit": "f0cb7e5"
+    },
+    {
+      "site": "원쌌",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 과학고·영재학교 키워드 클러스터(올림피아드/전형일정/학업성취도/공부법) 검색 결과 국제올림피아드 수상 소식은 모두 7~8월 보도로 기간 초과, 11월 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "5413aa0"
+    },
+    {
+      "site": "하이스코어",
+      "status": "skipped",
+      "category": "",
+      "detail": "SEO Category A-E 재점검 결과 변경 불필요(title/description/schema/alt/robots·sitemap 이상 없음). Category F 검증된 신규 키워드 후보 없어 보류. 뉴스: 외고·국제고·국제중 키워드 클러스터 검색 결과 2027학년도 자기주도학습전형 세부 일정은 아직 미공개, 11월 신규 적합 기사 미확인, 최신 뉴스 날짜만 갱신",
+      "commit": "b7cfbf4"
+    },
+    {
+      "site": "⏱ 소요시간",
+      "status": "info",
+      "category": "",
+      "detail": "총 10분 소요 (시작 09:15~종료 09:25, KST 기준)",
+      "commit": ""
+    }
+  ],
+  "flagged": [
+    "날짜 갱신: 한글완전정복 | 2026-11-30",
+    "날짜 갱신: 코딩미 | 2026-11-30",
+    "날짜 갱신: 잉글리시이지 | 2026-11-30",
+    "날짜 갱신: LK 엘케이 | 2026-11-30",
+    "날짜 갱신: 성공적인 창업 | 2026-11-30",
+    "날짜 갱신: 스터디123 | 2026-11-30",
+    "날짜 갱신: 1등급만들기(강진과외) | 2026-11-30",
+    "날짜 갱신: 탄탄과외(강릉과외) | 2026-11-30",
+    "날짜 갱신: 성적오름 | 2026-11-30",
+    "날짜 갱신: 국제학교전문과외 | 2026-11-30",
+    "날짜 갱신: 홍성과외 | 2026-11-30",
+    "날짜 갱신: 진주산청과외 | 2026-11-30",
+    "날짜 갱신: 영암과외 | 2026-11-30",
+    "날짜 갱신: 김해과외 | 2026-11-30",
+    "날짜 갱신: 나주과외 | 2026-11-30",
+    "날짜 갱신: 전주과외 | 2026-11-30",
+    "날짜 갱신: 안동과외 | 2026-11-30",
+    "날짜 갱신: 경주과외 | 2026-11-30",
+    "날짜 갱신: 영천과외 | 2026-11-30",
+    "날짜 갱신: 영주과외 | 2026-11-30",
+    "날짜 갱신: 원쌌 | 2026-11-30",
+    "날짜 갱신: 하이스코어 | 2026-11-30"
+  ]
+}
