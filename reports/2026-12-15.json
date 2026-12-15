@@ -1,0 +1,191 @@
+{
+  "type": "seo_log",
+  "date": "2026-12-15",
+  "entries": [
+    {
+      "site": "한글완전정복",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "7ac1e52"
+    },
+    {
+      "site": "코딩미",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "0b796f8"
+    },
+    {
+      "site": "잉글리시이지",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "b0066b5"
+    },
+    {
+      "site": "LK 엘케이",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "ec1307a"
+    },
+    {
+      "site": "성공적인 창업",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "4220ebe"
+    },
+    {
+      "site": "스터디123",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "3ebc0ac"
+    },
+    {
+      "site": "1등급만들기(강진과외)",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "0940bc3"
+    },
+    {
+      "site": "탄탄과외(강릉과외)",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "773f370"
+    },
+    {
+      "site": "성적오름",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "0b267a7"
+    },
+    {
+      "site": "국제학교전문과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "1df256f"
+    },
+    {
+      "site": "홍성과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "31c1fe1"
+    },
+    {
+      "site": "진주산청과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "3dab1dd"
+    },
+    {
+      "site": "영암과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "d5115a7"
+    },
+    {
+      "site": "김해과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "5dd4716"
+    },
+    {
+      "site": "나주과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "02fc12c"
+    },
+    {
+      "site": "전주과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "56cb7aa"
+    },
+    {
+      "site": "안동과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "722d798"
+    },
+    {
+      "site": "경주과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "da6a37a"
+    },
+    {
+      "site": "영천과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "fc7c113"
+    },
+    {
+      "site": "영주과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "ffdd22f"
+    },
+    {
+      "site": "원쌌",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "783374e"
+    },
+    {
+      "site": "하이스코어",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part1 점검 전부 정상(detached HEAD 없음, git clean, sitemap 유효, 뉴스 21일 이내). Part2 SEO: alt텍스트/메타title·description 길이/schema.org JSON-LD 모두 기존 상태로 양호해 새로 적용할 안전한 개선사항 없어 스킵. Part4 뉴스: 검색한 후보 기사들이 모두 최신성(최근1-2개월)·관련성·지역명 일치 기준 중 하나 이상에 미달해 신규 기사 없음 — 기존 최신 카드 날짜만 2026-12-15로 갱신.",
+      "commit": "1723ef7"
+    },
+    {
+      "site": "⏱ 소요시간",
+      "status": "info",
+      "category": "",
+      "detail": "총 9분 소요 (시작 09:15~종료 09:24, KST 기준)",
+      "commit": ""
+    }
+  ],
+  "flagged": [
+    "날짜 갱신: 한글완전정복 | 2026-12-15",
+    "날짜 갱신: 코딩미 | 2026-12-15",
+    "날짜 갱신: 잉글리시이지 | 2026-12-15",
+    "날짜 갱신: LK 엘케이 | 2026-12-15",
+    "날짜 갱신: 성공적인 창업 | 2026-12-15",
+    "날짜 갱신: 스터디123 | 2026-12-15",
+    "날짜 갱신: 1등급만들기(강진과외) | 2026-12-15",
+    "날짜 갱신: 탄탄과외(강릉과외) | 2026-12-15",
+    "날짜 갱신: 성적오름 | 2026-12-15",
+    "날짜 갱신: 국제학교전문과외 | 2026-12-15",
+    "날짜 갱신: 홍성과외 | 2026-12-15",
+    "날짜 갱신: 진주산청과외 | 2026-12-15",
+    "날짜 갱신: 영암과외 | 2026-12-15",
+    "날짜 갱신: 김해과외 | 2026-12-15",
+    "날짜 갱신: 나주과외 | 2026-12-15",
+    "날짜 갱신: 전주과외 | 2026-12-15",
+    "날짜 갱신: 안동과외 | 2026-12-15",
+    "날짜 갱신: 경주과외 | 2026-12-15",
+    "날짜 갱신: 영천과외 | 2026-12-15",
+    "날짜 갱신: 영주과외 | 2026-12-15",
+    "날짜 갱신: 원쌌 | 2026-12-15",
+    "날짜 갱신: 하이스코어 | 2026-12-15"
+  ]
+}
