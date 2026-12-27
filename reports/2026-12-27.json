@@ -1,0 +1,191 @@
+{
+  "type": "seo_log",
+  "date": "2026-12-27",
+  "entries": [
+    {
+      "site": "한글완전정복",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음(기존 메타/스키마 양호, 검증된 신규 키워드 없음). Part 4: 신규 기사 없어 최신 카드 날짜만 갱신.",
+      "commit": "ad9a95a"
+    },
+    {
+      "site": "코딩미",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 신규 기사 없어 최신 카드 날짜만 갱신.",
+      "commit": "658af86"
+    },
+    {
+      "site": "잉글리시이지",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 우선 지역(검단·시흥·부산·강릉·광진구·사천) 검색에도 적합 기사 없어 날짜만 갱신.",
+      "commit": "cbefc61"
+    },
+    {
+      "site": "LK 엘케이",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 소상공인/키오스크 업계 동향 검색에 신선한 기사 없어 날짜만 갱신.",
+      "commit": "f8a7e5e"
+    },
+    {
+      "site": "성공적인 창업",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 카드수수료/POS 업계 동향 검색에 신선한 기사 없어 날짜만 갱신.",
+      "commit": "09b3dbe"
+    },
+    {
+      "site": "스터디123",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 검정고시 응시자격 변경 뉴스 없어 날짜만 갱신.",
+      "commit": "4682716"
+    },
+    {
+      "site": "1등급만들기(강진과외)",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 강진 지역명 포함 적합 기사 없어 날짜만 갱신.",
+      "commit": "55f401b"
+    },
+    {
+      "site": "탄탄과외(강릉과외)",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 강릉 동명초 등 지정 검색에도 적합 기사 없어 날짜만 갱신.",
+      "commit": "a8841b4"
+    },
+    {
+      "site": "성적오름",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: PISA 읽기 저성취 기사 후보 발견했으나 어제 이미 게재된 기사라 중복 확인 후 날짜만 갱신.",
+      "commit": "98b60ab"
+    },
+    {
+      "site": "국제학교전문과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: type-check 통과, 변경사항 없음. Part 4: 채드윅송도·브랭섬홀아시아 등 지정 학교 검색에도 적합 기사 없어 날짜만 갱신.",
+      "commit": "a68fd16"
+    },
+    {
+      "site": "홍성과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 홍주고 2027학년도 교육과정 준비 기사(한국교육신문, 12/24) 검증 후 신규 추가.",
+      "commit": "d20530b"
+    },
+    {
+      "site": "진주산청과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 진주·산청 지역 적합 기사 없어 날짜만 갱신.",
+      "commit": "1ff3e20"
+    },
+    {
+      "site": "영암과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 영암 시종초·신북초 지정 검색에도 적합 기사 없어 날짜만 갱신.",
+      "commit": "63728b2"
+    },
+    {
+      "site": "김해과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 김해 삼계동·장유동 지정 검색에도 적합 기사 없어 날짜만 갱신.",
+      "commit": "bc40b49"
+    },
+    {
+      "site": "나주과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 나주 혁신도시 지정 검색에도 적합 기사 없어 날짜만 갱신.",
+      "commit": "938cd31"
+    },
+    {
+      "site": "전주과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 전주 신시가지·진북초 지정 검색에도 적합 기사 없어 날짜만 갱신.",
+      "commit": "9c3e07c"
+    },
+    {
+      "site": "안동과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 안동 옥동 지정 검색에도 적합 기사 없어 날짜만 갱신.",
+      "commit": "700fd26"
+    },
+    {
+      "site": "경주과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 경주 지역 적합 기사 없어 날짜만 갱신.",
+      "commit": "34a2463"
+    },
+    {
+      "site": "영천과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 영천 신녕면·화산초 지정 검색에도 적합 기사 없어 날짜만 갱신.",
+      "commit": "682a907"
+    },
+    {
+      "site": "영주과외",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 영주제일고 2026학년도 생활교육 최우수교 선정 기사(매일신문, 12/24) 검증 후 신규 추가.",
+      "commit": "8d64435"
+    },
+    {
+      "site": "원쌌",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 과학고/영재학교 4대 키워드 클러스터 검색에도 적합 기사 없어 날짜만 갱신.",
+      "commit": "0a21fd9"
+    },
+    {
+      "site": "하이스코어",
+      "status": "skipped",
+      "category": "",
+      "detail": "Part 2: 변경사항 없음. Part 4: 외고/국제고/국제중 4대 키워드 클러스터 검색에도 적합 기사 없어 날짜만 갱신.",
+      "commit": "c6fd2dd"
+    },
+    {
+      "site": "⏱ 소요시간",
+      "status": "info",
+      "category": "",
+      "detail": "총 9분 소요 (시작 09:04~종료 09:13, KST 기준)",
+      "commit": ""
+    }
+  ],
+  "flagged": [
+    "뉴스 추가: 영주과외 | 2026-12-27 | 영주제일고, 2026학년도 학생 생활교육 최우수교 선정 | https://www.imaeil.com/page/view/2026122413503169004",
+    "뉴스 추가: 홍성과외 | 2026-12-27 | 홍주고, 2027학년도 교육과정 준비 본격화 | https://hangyo.com/mobile/article.html?no=110543",
+    "날짜 갱신: 한글완전정복 | 2026-12-27",
+    "날짜 갱신: 코딩미 | 2026-12-27",
+    "날짜 갱신: 잉글리시이지 | 2026-12-27",
+    "날짜 갱신: LK 엘케이 | 2026-12-27",
+    "날짜 갱신: 성공적인 창업 | 2026-12-27",
+    "날짜 갱신: 스터디123 | 2026-12-27",
+    "날짜 갱신: 1등급만들기(강진과외) | 2026-12-27",
+    "날짜 갱신: 탄탄과외(강릉과외) | 2026-12-27",
+    "날짜 갱신: 성적오름 | 2026-12-27",
+    "날짜 갱신: 국제학교전문과외 | 2026-12-27",
+    "날짜 갱신: 진주산청과외 | 2026-12-27",
+    "날짜 갱신: 영암과외 | 2026-12-27",
+    "날짜 갱신: 김해과외 | 2026-12-27",
+    "날짜 갱신: 나주과외 | 2026-12-27",
+    "날짜 갱신: 전주과외 | 2026-12-27",
+    "날짜 갱신: 안동과외 | 2026-12-27",
+    "날짜 갱신: 경주과외 | 2026-12-27",
+    "날짜 갱신: 영천과외 | 2026-12-27",
+    "날짜 갱신: 원쌌 | 2026-12-27",
+    "날짜 갱신: 하이스코어 | 2026-12-27"
+  ]
+}
